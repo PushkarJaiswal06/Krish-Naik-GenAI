@@ -1,0 +1,3 @@
+Hello My Name is Pushkar Jaiswal 
+I am studying python libraries 
+This file will be copied to another using shutil lib

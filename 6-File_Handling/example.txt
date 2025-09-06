@@ -1,0 +1,8 @@
+Hello , My name is Pushkar Jaiswal 
+I am studying File Handling in Python.
+How are you ?
+I am Good .
+New line appended via code
+First line
+Second line 
+Third line
